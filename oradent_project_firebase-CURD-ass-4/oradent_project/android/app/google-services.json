@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "283669615281",
+    "project_id": "oradentproject",
+    "storage_bucket": "oradentproject.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:283669615281:android:3b053b6c94f4175f690890",
+        "android_client_info": {
+          "package_name": "com.example.oradent_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB3MTKspeNZO322XbtcAsmHCIiKNkOabB0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

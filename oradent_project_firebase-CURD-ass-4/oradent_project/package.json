@@ -1,0 +1,20 @@
+{
+  "name": "oradent_project",
+  "version": "1.0.0",
+  "description": "```bash flutter pub get dart run sqflite_common_ffi_web:setup      # ONE TIME ONLY - adds sqlite3.wasm + sqflite_sw.js to /web flutter run -d chrome --web-port 5000      # keep the same port every time! ``` (Windows: just double-click `setup_web.bat`. In VS Code you can also press F5 and pick \"Oradent (Chrome, fixed port 5000)\".)",
+  "main": "index.js",
+  "directories": {
+    "lib": "lib",
+    "test": "test"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "firebase-admin": "^14.6.0"
+  }
+}
